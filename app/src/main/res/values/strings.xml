@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Image Audio Classifier</string>
+    <string name="start_image_activity">Start Image Activity</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="camera_image">Camera Image</string>
+    <string name="todo">TODO</string>
+    <string name="a_i_right_at_your_fingertips">A.I Right at Your Fingertips</string>
+    <string name="start_audio_activity">Start Audio Activity</string>
+    <string name="image_and_audio_classifier">Image and Audio Classifier</string>
+    <string name="start_image_activity2">Start Image Activity</string>
+    <string name="todo2">TODO</string>
+    <string name="capture">Capture</string>
+    <string name="todo3">TODO</string>
+    <string name="library">library</string>
+    <string name="todo4">TODO</string>
+    <string name="classification_output">Classification Output</string>
+    <string name="image_classfication">Image Classfication</string>
+    <string name="start_recording">start recording</string>
+    <string name="stop_recording">Stop recording</string>
+    <string name="todo5">TODO</string>
+    <string name="todo6">TODO</string>
+    <string name="audio_classfication">Audio Classfication</string>
+    <string name="classification_output2">Classification Output</string>
+    <string name="specification">Specification</string>
+</resources>

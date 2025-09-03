@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".supporter.AudioSupporterActivity">
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:foreground="@drawable/foreground"
+        android:scaleType="fitXY"
+        app:srcCompat="@drawable/ai" />
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Audio Classfication"
+        android:layout_centerHorizontal="true"
+        android:textColor="#FFD700"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        tools:ignore="TextSizeCheck,TextSizeCheck" />
+
+    <LinearLayout
+        android:id="@+id/ll"
+        android:layout_width="360dp"
+        android:layout_height="211dp"
+        android:layout_marginTop="80dp"
+        android:background="@drawable/border3"
+        android:orientation="horizontal"
+        android:layout_centerHorizontal="true">
+        <pl.droidsonroids.gif.GifImageView
+            android:id="@+id/sw"
+            android:layout_marginStart="10dp"
+            android:layout_gravity="center"
+            android:layout_width="340dp"
+            android:layout_height="200dp"
+            android:scaleType="fitXY"
+            android:src="@drawable/soundwave"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/textViewOutput"
+        android:layout_width="267dp"
+        android:layout_height="126dp"
+        android:layout_marginTop="28dp"
+        android:maxLines="5"
+        android:scrollbars="vertical"
+        android:text="Classification Output"
+        android:layout_below="@id/ll"
+        android:layout_centerHorizontal="true"
+        android:textAlignment="center"
+        android:textColor="#FFFFCC"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        tools:ignore="TextSizeCheck"/>
+
+    <TextView
+        android:id="@+id/textViewSpec"
+        android:layout_width="263dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="28dp"
+        android:text="Specification"
+        android:textColor="#FFFFCC"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_below="@id/textViewOutput"
+        android:layout_centerHorizontal="true"
+        android:textAlignment="center"
+        />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/buttonStartRecording"
+        android:layout_width="135dp"
+        android:layout_height="58dp"
+        android:layout_marginStart="48dp"
+        android:onClick="onStartRecording"
+        android:layout_marginTop="52dp"
+        android:background="@drawable/border2"
+        android:drawableStart="@drawable/baseline_record_voice_over_24"
+        android:padding="10dp"
+        android:text="Start Recording"
+        android:textColor="#00C2D4"
+        android:layout_below="@id/textViewSpec" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/buttonStopRecording"
+        android:layout_width="135dp"
+        android:layout_height="58dp"
+        android:layout_marginEnd="32dp"
+        android:layout_marginTop="52dp"
+        android:background="@drawable/border"
+        android:drawableStart="@drawable/baseline_stop_circle_24"
+        android:onClick="onStopRecording"
+        android:padding="10dp"
+        android:text="Stop Recording"
+        android:textColor="#d60720"
+        android:layout_below="@id/textViewSpec"
+        android:layout_alignParentEnd="true"/>
+
+</RelativeLayout>
